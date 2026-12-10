@@ -1,0 +1,3 @@
+AI may be useful, but useful is not the same as necessary. Humanity has survived and solved enormous problems through human ingenuity, cooperation, science, and ordinary tools—long before AI existed. We can address disease, climate change, and education by investing in people and proven technologies, without making society dependent on systems that can be biased, unreliable, or controlled by a few powerful organizations.
+
+AI can accelerate some tasks, but speed is not always progress: errors made at scale can harm millions, and replacing human expertise can weaken the very institutions we rely on. The real necessity is responsible human judgment and collective action. AI can assist those things, but humanity does not need AI to endure or flourish.

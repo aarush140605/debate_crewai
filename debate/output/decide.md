@@ -1,0 +1,5 @@
+The **opposition is more convincing**. The motion claims AI is *necessary* for humanity, which is stronger than saying it is useful or can help solve major problems. The supporting side gives compelling examples of how AI could accelerate research, forecasting, and access to expertise, but it does not show that these goals cannot be pursued through human effort and other technologies.
+
+The opposition directly addresses that distinction: humanity has made progress without AI, and dependence on AI could introduce risks such as scaled errors, bias, and concentrated control. The supporting side acknowledges that AI needs human guidance, but that does not establish that humanity needs AI itself.
+
+This does not mean AI lacks value. It means that, on the arguments presented, its benefits make it a potentially powerful tool—not a demonstrated necessity for humanity to endure or flourish.
